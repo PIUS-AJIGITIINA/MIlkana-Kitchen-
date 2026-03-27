@@ -1,0 +1,7 @@
+{
+  "name": "Milkana Kitchen",
+  "description": "The best Vegetable and Egg Fried Rice in town, served with our signature chilly sauce.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
